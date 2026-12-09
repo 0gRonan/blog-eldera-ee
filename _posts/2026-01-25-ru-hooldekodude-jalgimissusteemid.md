@@ -3,14 +3,14 @@ layout: post
 title: "Системы наблюдения в домах ухода: безопасность и эффективность"
 description: "Руководство для учреждений по уходу по внедрению систем наблюдения: как повысить безопасность проживающих и сделать работу персонала эффективнее."
 date: 2026-01-25 09:00:00 +0200
-slug: sistemy-nablyudeniya-v-domah-uhoda
+slug: hooldekodude-jalgimissusteemid
 lang: ru
-image: /assets/img/posts/sistemy-nablyudeniya-v-domah-uhoda.webp
+image: /assets/img/posts/hooldekodude-jalgimissusteemid.webp
 image_alt: "Пожилые жители и сотрудница по уходу в общей комнате отдыха"
-permalink: /ru/sistemy-nablyudeniya-v-domah-uhoda/
+permalink: /ru/hooldekodude-jalgimissusteemid/
 alternates:
   - lang: ru
-    url: https://blog.eldera.ee/ru/sistemy-nablyudeniya-v-domah-uhoda/
+    url: https://blog.eldera.ee/ru/hooldekodude-jalgimissusteemid/
   - lang: fi
     url: https://blog.eldera.fi/hoivakotien-valvontajarjestelmat/
   - lang: et

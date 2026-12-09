@@ -3,14 +3,14 @@ layout: post
 title: "Дистанционный присмотр за пожилыми родителями: полное руководство"
 description: "Подробное руководство о том, как обеспечить безопасность и спокойствие родителей с помощью современных технологий, даже если вы живёте далеко от них."
 date: 2026-01-15 09:00:00 +0200
-slug: distantsionnyj-prismotr-za-pozhilymi-roditelyami-rukovodstvo
+slug: eakate-vanemate-kaugjalgimine-juhend
 lang: ru
-image: /assets/img/posts/distantsionnyj-prismotr-za-pozhilymi-roditelyami-rukovodstvo.webp
+image: /assets/img/posts/eakate-vanemate-kaugjalgimine-juhend.webp
 image_alt: "Пожилая женщина сидит на диване и смотрит в окно"
-permalink: /ru/distantsionnyj-prismotr-za-pozhilymi-roditelyami-rukovodstvo/
+permalink: /ru/eakate-vanemate-kaugjalgimine-juhend/
 alternates:
   - lang: ru
-    url: https://blog.eldera.ee/ru/distantsionnyj-prismotr-za-pozhilymi-roditelyami-rukovodstvo/
+    url: https://blog.eldera.ee/ru/eakate-vanemate-kaugjalgimine-juhend/
   - lang: fi
     url: https://blog.eldera.fi/ikaantyneiden-vanhempien-etaseuranta-opas/
   - lang: et

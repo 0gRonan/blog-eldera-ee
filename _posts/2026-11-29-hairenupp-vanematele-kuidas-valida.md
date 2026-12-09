@@ -13,7 +13,7 @@ alternates:
   - lang: fi
     url: https://blog.eldera.fi/turvapainike-vanhemmille-miten-valita/
   - lang: ru
-    url: https://blog.eldera.ee/ru/knopka-sos-dlya-roditelej-kak-vybrat/
+    url: https://blog.eldera.ee/ru/hairenupp-vanematele-kuidas-valida/
   - lang: lv
     url: https://blog.eldera.lv/drosibas-poga-vecakiem-ka-izveleties/
 ---

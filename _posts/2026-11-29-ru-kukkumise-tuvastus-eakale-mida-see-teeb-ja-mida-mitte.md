@@ -3,14 +3,14 @@ layout: post
 title: "Определение падения у пожилых: что оно делает и чего не делает"
 description: "Что делает датчик падения для пожилого человека и чего не делает: он помогает оповестить близких, но не распознаёт каждое падение и не заменяет кнопку SOS и звонок на 112."
 date: 2026-11-29 09:15:00 +0200
-slug: opredelenie-padeniya-u-pozhilyh-chto-delaet-i-chego-ne-delaet
+slug: kukkumise-tuvastus-eakale-mida-see-teeb-ja-mida-mitte
 lang: ru
-image: /assets/img/posts/opredelenie-padeniya-u-pozhilyh-chto-delaet-i-chego-ne-delaet.webp
+image: /assets/img/posts/kukkumise-tuvastus-eakale-mida-see-teeb-ja-mida-mitte.webp
 image_alt: "Кнопка Eldera Go и пример экрана оповещений в приложении"
-permalink: /ru/opredelenie-padeniya-u-pozhilyh-chto-delaet-i-chego-ne-delaet/
+permalink: /ru/kukkumise-tuvastus-eakale-mida-see-teeb-ja-mida-mitte/
 alternates:
   - lang: ru
-    url: https://blog.eldera.ee/ru/opredelenie-padeniya-u-pozhilyh-chto-delaet-i-chego-ne-delaet/
+    url: https://blog.eldera.ee/ru/kukkumise-tuvastus-eakale-mida-see-teeb-ja-mida-mitte/
   - lang: fi
     url: https://blog.eldera.fi/kaatumisen-tunnistus-ikaihmiselle-mita-se-tekee-ja-mita-ei/
   - lang: et

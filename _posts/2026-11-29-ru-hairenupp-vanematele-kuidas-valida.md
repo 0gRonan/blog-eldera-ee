@@ -3,14 +3,14 @@ layout: post
 title: "Кнопка SOS для родителей: как выбрать"
 description: "Как выбрать тревожную кнопку для пожилого человека, если родители живут одни: кому приходит сигнал SOS, нужен ли смартфон и что делает определение падения."
 date: 2026-11-29 09:00:00 +0200
-slug: knopka-sos-dlya-roditelej-kak-vybrat
+slug: hairenupp-vanematele-kuidas-valida
 lang: ru
-image: /assets/img/posts/knopka-sos-dlya-roditelej-kak-vybrat.webp
+image: /assets/img/posts/hairenupp-vanematele-kuidas-valida.webp
 image_alt: "Кнопка Eldera Go на запястье"
-permalink: /ru/knopka-sos-dlya-roditelej-kak-vybrat/
+permalink: /ru/hairenupp-vanematele-kuidas-valida/
 alternates:
   - lang: ru
-    url: https://blog.eldera.ee/ru/knopka-sos-dlya-roditelej-kak-vybrat/
+    url: https://blog.eldera.ee/ru/hairenupp-vanematele-kuidas-valida/
   - lang: fi
     url: https://blog.eldera.fi/turvapainike-vanhemmille-miten-valita/
   - lang: et
