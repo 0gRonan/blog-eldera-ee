@@ -1,0 +1,28 @@
+---
+layout: default
+---
+{%- if page.lang == 'ru' and site.i18n.ru -%}{%- assign L = site.i18n.ru -%}{%- else -%}{%- assign L = site -%}{%- endif -%}
+<article class="article" itemscope itemtype="https://schema.org/Article">
+  <nav class="crumbs" aria-label="{{ L.t.breadcrumbs }}">
+    <ol>
+      <li><a href="{{ L.main_site }}">{{ L.t.home }}</a></li>
+      <li><a href="{{ L.blog_home | relative_url }}">{{ L.t.blog }}</a></li>
+      <li aria-current="page">{{ page.title }}</li>
+    </ol>
+  </nav>
+  <h1 itemprop="headline">{{ page.title }}</h1>
+  <p class="meta"><time datetime="{{ page.date | date_to_xmlschema }}" itemprop="datePublished">{{ page.date | date: '%d.%m.%Y' }}</time></p>
+  {%- if page.image %}
+  {%- assign hero = page.image %}
+  {%- unless hero contains '://' %}{% assign hero = hero | relative_url %}{% endunless %}
+  <img class="hero" src="{{ hero }}" alt="{{ page.image_alt | default: page.title | escape }}" itemprop="image">
+  {%- endif %}
+  <div class="prose" itemprop="articleBody">
+  {{ content }}
+  </div>
+  <aside class="cta">
+    <h2>{{ L.t.cta_title }}</h2>
+    <p>{{ L.t.cta_text }}</p>
+    <a class="btn" href="{{ L.contact_url }}">{{ L.t.cta_button }}</a>
+  </aside>
+</article>

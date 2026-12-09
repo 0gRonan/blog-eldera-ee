@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" width="720" height="400" role="img" aria-label="Väljamõeldud näide: Külmkapi avamised päevas" font-family="Inter, Arial, sans-serif">
+<rect width="720" height="400" rx="16" fill="#F3F8EC"/>
+<text x="30" y="40" font-size="15" font-weight="700" fill="#F0A04B">VÄLJAMÕELDUD NÄIDE</text>
+<text x="30" y="66" font-size="20" font-weight="700" fill="#1A3A5C">Külmkapi avamised päevas</text>
+<line x1="70" y1="313" x2="680" y2="313" stroke="#DCE6EE"/>
+<text x="58" y="318" font-size="13" text-anchor="end" fill="#4A6B7A">0</text>
+<line x1="70" y1="262" x2="680" y2="262" stroke="#DCE6EE"/>
+<text x="58" y="267" font-size="13" text-anchor="end" fill="#4A6B7A">2</text>
+<line x1="70" y1="210" x2="680" y2="210" stroke="#DCE6EE"/>
+<text x="58" y="216" font-size="13" text-anchor="end" fill="#4A6B7A">4</text>
+<line x1="70" y1="159" x2="680" y2="159" stroke="#DCE6EE"/>
+<text x="58" y="164" font-size="13" text-anchor="end" fill="#4A6B7A">6</text>
+<line x1="70" y1="108" x2="680" y2="108" stroke="#DCE6EE"/>
+<text x="58" y="113" font-size="13" text-anchor="end" fill="#4A6B7A">8</text>
+<rect x="70" y="108" width="610" height="51" fill="#8CD06B" opacity="0.18"/>
+<rect x="87" y="134" width="52" height="179" rx="6" fill="#1A3A5C"/>
+<text x="114" y="126" font-size="15" font-weight="700" text-anchor="middle" fill="#1A3A5C">7</text>
+<text x="114" y="337" font-size="14" text-anchor="middle" fill="#1A3A5C">E</text>
+<rect x="175" y="108" width="52" height="205" rx="6" fill="#1A3A5C"/>
+<text x="201" y="100" font-size="15" font-weight="700" text-anchor="middle" fill="#1A3A5C">8</text>
+<text x="201" y="337" font-size="14" text-anchor="middle" fill="#1A3A5C">T</text>
+<rect x="262" y="159" width="52" height="154" rx="6" fill="#1A3A5C"/>
+<text x="288" y="151" font-size="15" font-weight="700" text-anchor="middle" fill="#1A3A5C">6</text>
+<text x="288" y="337" font-size="14" text-anchor="middle" fill="#1A3A5C">K</text>
+<rect x="349" y="134" width="52" height="179" rx="6" fill="#1A3A5C"/>
+<text x="375" y="126" font-size="15" font-weight="700" text-anchor="middle" fill="#1A3A5C">7</text>
+<text x="375" y="337" font-size="14" text-anchor="middle" fill="#1A3A5C">N</text>
+<rect x="436" y="210" width="52" height="102" rx="6" fill="#F0A04B"/>
+<text x="462" y="202" font-size="15" font-weight="700" text-anchor="middle" fill="#1A3A5C">4</text>
+<text x="462" y="337" font-size="14" text-anchor="middle" fill="#1A3A5C">R</text>
+<rect x="523" y="262" width="52" height="51" rx="6" fill="#F0A04B"/>
+<text x="549" y="254" font-size="15" font-weight="700" text-anchor="middle" fill="#1A3A5C">2</text>
+<text x="549" y="337" font-size="14" text-anchor="middle" fill="#1A3A5C">L</text>
+<rect x="610" y="287" width="52" height="26" rx="6" fill="#F0A04B"/>
+<text x="636" y="279" font-size="15" font-weight="700" text-anchor="middle" fill="#1A3A5C">1</text>
+<text x="636" y="337" font-size="14" text-anchor="middle" fill="#1A3A5C">P</text>
+<text x="30" y="372" font-size="15" font-style="italic" fill="#2A4A6C">Muutus käitumises, mitte meditsiiniline diagnoos.</text>
+</svg>

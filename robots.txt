@@ -1,0 +1,14 @@
+---
+layout: null
+permalink: /robots.txt
+---
+{%- if site.launched -%}
+User-agent: *
+Allow: /
+
+Sitemap: {{ site.url }}/sitemap.xml
+{%- else -%}
+# Blog not launched yet (launched: false in _config.yml)
+User-agent: *
+Disallow: /
+{%- endif %}

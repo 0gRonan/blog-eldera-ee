@@ -1,0 +1,16 @@
+{%- if page.lang == 'ru' and site.i18n.ru -%}{%- assign L = site.i18n.ru -%}{%- else -%}{%- assign L = site -%}{%- endif -%}
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="{{ L.main_site }}" aria-label="Eldera – {{ L.main_site | remove: 'https://' }}">
+      <img src="{{ '/assets/img/logo.webp' | relative_url }}" alt="" width="40" height="37">
+      <span class="logo-word">Eldera</span>
+    </a>
+    <nav class="main-nav" aria-label="{{ L.t.nav_label }}">
+      <a href="{{ L.blog_home | relative_url }}" aria-current="page">{{ L.t.blog }}</a>
+      {%- for item in L.nav %}
+      <a href="{{ item.url }}">{{ item.label }}</a>
+      {%- endfor %}
+    </nav>
+    <a class="btn" href="{{ L.contact_url }}">{{ L.t.cta_button }}</a>
+  </div>
+</header>

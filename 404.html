@@ -1,0 +1,10 @@
+---
+layout: default
+permalink: /404.html
+title: 404
+description: 404
+---
+{%- if page.lang == 'ru' and site.i18n.ru -%}{%- assign L = site.i18n.ru -%}{%- else -%}{%- assign L = site -%}{%- endif -%}
+<h1>404</h1>
+<p>{{ L.t.not_found }}</p>
+<p><a class="btn" href="{{ '/' | relative_url }}">{{ L.t.back_to_blog }}</a></p>

@@ -1,0 +1,42 @@
+---
+layout: default
+lang: ru
+permalink: /ru/
+alternates:
+  - lang: et
+    url: https://blog.eldera.ee/
+  - lang: ru
+    url: https://blog.eldera.ee/ru/
+---
+{%- if page.lang == 'ru' and site.i18n.ru -%}{%- assign L = site.i18n.ru -%}{%- else -%}{%- assign L = site -%}{%- endif -%}
+{%- assign lang_posts = site.posts | where: "lang", L.lang -%}
+<h1>{{ L.title }}</h1>
+<p class="lead">{{ L.description }}</p>
+{% if lang_posts.size == 0 %}
+<div class="empty">
+  <h2>{{ L.t.empty_title }}</h2>
+  <p>{{ L.t.empty_text }}</p>
+  <a class="btn" href="{{ L.main_site }}">{{ L.main_site | remove: 'https://' }}</a>
+</div>
+{% else %}
+<ul class="posts">
+  {%- for post in lang_posts %}
+  <li class="post-card">
+    {%- if post.image %}
+    {%- assign thumb = post.image %}{%- unless thumb contains '://' %}{% assign thumb = thumb | relative_url %}{% endunless %}
+    <a class="post-card-image" href="{{ post.url | relative_url }}">
+      <img src="{{ thumb }}" alt="{{ post.image_alt | default: post.title | escape }}" loading="lazy" width="240" height="150">
+    </a>
+    {%- endif %}
+    <div>
+      <p class="meta"><time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: '%d.%m.%Y' }}</time></p>
+      <h2><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h2>
+      {%- if post.description %}
+      <p class="excerpt">{{ post.description }}</p>
+      {%- endif %}
+      <a class="more" href="{{ post.url | relative_url }}">{{ L.t.read_more }} →</a>
+    </div>
+  </li>
+  {%- endfor %}
+</ul>
+{% endif %}

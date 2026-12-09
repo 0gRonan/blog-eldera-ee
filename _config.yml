@@ -1,0 +1,118 @@
+# ---------------------------------------------------------------
+# LAUNCH SWITCH: keep `false` until the first article is published.
+# false -> <meta robots noindex,nofollow> everywhere + robots.txt Disallow: /
+# true  -> indexable, robots.txt allows crawling and points to sitemap.xml
+# ---------------------------------------------------------------
+launched: true
+
+title: Blogi eakate turvalisusest ja igapäevaelust
+site_name: Eldera
+description: Artiklid eakate vanemate turvalisusest, igapäevaelust ja sellest, kuidas lähedased saavad muutusi õigel ajal märgata. Ilma kaamerateta.
+lang: et
+locale: et_EE
+theme_color: '#1A3A5C'
+url: https://blog.eldera.ee
+baseurl: ''
+blog_home: /
+main_site: https://eldera.ee
+contact_url: https://eldera.ee/telli
+privacy_url: https://eldera.ee/privaatsuspoliitika
+legal_url: https://eldera.ee/ettevotte-andmed
+terms_url: https://eldera.ee/muugitingimused
+legal_entity: E2Technologies OÜ
+legal_lines:
+- Eldera.ee – E2Technologies OÜ
+- Lõõtsa tn 5, Lasnamäe linnaosa, 11415 Tallinn, Eesti
+- Registrikood 17321777
+contact_email: info@e2.dev
+contact_phone: ''
+og_image: /assets/img/og-default.png
+nav:
+- label: Eldera Go
+  url: https://eldera.ee/hairenupp
+- label: Eldera Home
+  url: https://eldera.ee/kodune-jalgimine-ilma-kaamerata
+- label: Hinnad
+  url: https://eldera.ee/hinnad
+- label: KKK
+  url: https://eldera.ee/kkk
+t:
+  blog: Blogi
+  home: Avaleht
+  nav_label: Navigatsioon
+  breadcrumbs: Leivapuru
+  skip: Liigu sisu juurde
+  back_to_blog: Blogisse
+  read_more: Loe edasi
+  empty_title: Varsti
+  empty_text: Siia ilmuvad peagi artiklid eakate turvalisusest ja igapäevaelust kodus.
+  cta_title: Tahad Elderast rohkem teada?
+  cta_text: Eldera teavitab sinu valitud lähedasi – see ei ole ööpäevaringne häirekeskus. Räägi, kuidas saame aidata.
+  cta_button: Telli
+  footer_tagline: Eldera.ee – E2Technologies OÜ
+  footer_links: Lingid
+  footer_operator: Teenuse osutaja
+  privacy: Privaatsuspoliitika
+  legal: Ettevõtte andmed
+  terms: Müügi- ja lepingutingimused
+  copyright_owner: E2Technologies OÜ
+  copyright: Kõik õigused kaitstud.
+  not_found: Lehte ei leitud.
+# Russian section (/ru/): pages and posts with `lang: ru` use these values.
+i18n:
+  ru:
+    lang: ru
+    title: Блог о безопасности и повседневной жизни пожилых
+    description: Статьи о безопасности и повседневной жизни пожилых родителей и о том, как близким вовремя заметить перемены. Без камер.
+    locale: ru_RU
+    blog_home: /ru/
+    main_site: https://eldera.ee/ru
+    contact_url: https://eldera.ee/ru/telli
+    privacy_url: https://eldera.ee/ru/privaatsuspoliitika
+    legal_url: https://eldera.ee/ru/ettevotte-andmed
+    terms_url: https://eldera.ee/ru/muugitingimused
+    legal_lines:
+    - Eldera.ee – E2Technologies OÜ
+    - Lõõtsa tn 5, Lasnamäe linnaosa, 11415 Tallinn, Эстония
+    - Регистрационный код 17321777
+    nav:
+    - label: Eldera Go
+      url: https://eldera.ee/ru/hairenupp
+    - label: Eldera Home
+      url: https://eldera.ee/ru/kodune-jalgimine-ilma-kaamerata
+    - label: Цены
+      url: https://eldera.ee/ru/hinnad
+    - label: Вопросы
+      url: https://eldera.ee/ru/kkk
+    t:
+      blog: Блог
+      home: Главная
+      nav_label: Навигация
+      breadcrumbs: Навигационная цепочка
+      skip: Перейти к содержанию
+      back_to_blog: В блог
+      read_more: Читать далее
+      empty_title: Скоро
+      empty_text: Здесь скоро появятся статьи о безопасности и повседневной жизни пожилых людей дома.
+      cta_title: Хотите узнать больше об Eldera?
+      cta_text: Eldera оповещает выбранных вами близких — это не круглосуточный диспетчерский центр. Расскажите, чем мы можем помочь.
+      cta_button: Заказать
+      footer_tagline: Eldera.ee – E2Technologies OÜ
+      footer_links: Ссылки
+      footer_operator: Оператор
+      privacy: Политика конфиденциальности
+      legal: Данные компании
+      terms: Условия продажи и договора
+      copyright_owner: E2Technologies OÜ
+      copyright: Все права защищены.
+      not_found: Страница не найдена.
+permalink: /:title/
+timezone: Europe/Riga
+markdown: kramdown
+future: false
+exclude:
+- README.md
+- LICENSE
+- Gemfile
+- Gemfile.lock
+- node_modules
