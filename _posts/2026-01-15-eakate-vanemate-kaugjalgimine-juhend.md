@@ -5,7 +5,7 @@ description: "Põhjalik juhend sellest, kuidas tagada vanemate turvalisus ja mee
 date: 2026-01-15 09:00:00 +0200
 slug: eakate-vanemate-kaugjalgimine-juhend
 lang: et
-image: /assets/img/posts/attalinata-senioru-uzraudziba.webp
+image: /assets/img/posts/eakate-vanemate-kaugjalgimine-juhend.webp
 image_alt: "Eakas naine istub diivanil ja vaatab aknast välja"
 alternates:
   - lang: et

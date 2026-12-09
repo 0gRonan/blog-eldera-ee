@@ -5,7 +5,7 @@ description: "Подробное руководство о том, как обе
 date: 2026-01-15 09:00:00 +0200
 slug: distantsionnyj-prismotr-za-pozhilymi-roditelyami-rukovodstvo
 lang: ru
-image: /assets/img/posts/attalinata-senioru-uzraudziba.webp
+image: /assets/img/posts/distantsionnyj-prismotr-za-pozhilymi-roditelyami-rukovodstvo.webp
 image_alt: "Пожилая женщина сидит на диване и смотрит в окно"
 permalink: /ru/distantsionnyj-prismotr-za-pozhilymi-roditelyami-rukovodstvo/
 alternates:

@@ -5,7 +5,7 @@ description: "Juhend hooldusasutustele jälgimissüsteemide kasutuselevõtuks. K
 date: 2026-01-25 09:00:00 +0200
 slug: hooldekodude-jalgimissusteemid
 lang: et
-image: /assets/img/posts/senioru-aprupes-uzraudzibas-sistemas.webp
+image: /assets/img/posts/hooldekodude-jalgimissusteemid.webp
 image_alt: "Eakad elanikud ja hooldustöötaja ühises puhkeruumis"
 alternates:
   - lang: et

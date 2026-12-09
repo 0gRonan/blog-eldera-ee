@@ -5,8 +5,8 @@ description: "Что делает датчик падения для пожил�
 date: 2026-11-29 09:15:00 +0200
 slug: opredelenie-padeniya-u-pozhilyh-chto-delaet-i-chego-ne-delaet
 lang: ru
-image: /assets/img/posts/eldera-gimenes-lietotne-bridinajumi.webp
-image_alt: "Пример экрана оповещений в приложении: нажатие кнопки SOS и обнаруженное падение"
+image: /assets/img/posts/opredelenie-padeniya-u-pozhilyh-chto-delaet-i-chego-ne-delaet.webp
+image_alt: "Кнопка Eldera Go и пример экрана оповещений в приложении"
 permalink: /ru/opredelenie-padeniya-u-pozhilyh-chto-delaet-i-chego-ne-delaet/
 alternates:
   - lang: ru
@@ -26,8 +26,6 @@ alternates:
 Носимое устройство, например [Eldera Go](https://eldera.ee/ru/hairenupp), может распознать возможное падение и отправить оповещение, даже если кнопка SOS не нажата. Сигнал приходит выбранным вами близким в семейное приложение. После этого близкие могут попробовать связаться с пожилым человеком через само устройство и, если он вне дома, увидеть примерное местоположение.
 
 Это полезно в ситуациях, когда важно время: человек упал, растерян или не дотягивается до кнопки, а близкие узнали бы об этом лишь через несколько часов. Функция работает в фоне — пожилому человеку не нужно помнить, что «датчик надо включить». Ему нужно носить устройство и следить, чтобы оно было заряжено. Подробнее читайте о [датчике падения](https://eldera.ee/ru/kukkumisandur).
-
-![Кнопка Eldera Go с определением падения на запястье](/assets/img/posts/eldera-go-drosibas-poga-senioriem-rokasspradze.webp)
 
 ## Чего оно не умеет
 

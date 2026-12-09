@@ -5,7 +5,7 @@ description: "Как выбрать тревожную кнопку для по�
 date: 2026-11-29 09:00:00 +0200
 slug: knopka-sos-dlya-roditelej-kak-vybrat
 lang: ru
-image: /assets/img/posts/eldera-go-drosibas-poga-senioriem-rokasspradze.webp
+image: /assets/img/posts/knopka-sos-dlya-roditelej-kak-vybrat.webp
 image_alt: "Кнопка Eldera Go на запястье"
 permalink: /ru/knopka-sos-dlya-roditelej-kak-vybrat/
 alternates:

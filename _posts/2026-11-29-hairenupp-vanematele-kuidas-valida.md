@@ -5,7 +5,7 @@ description: "Kuidas valida häirenuppu eakale, kui vanemad elavad üksi: kellel
 date: 2026-11-29 09:00:00 +0200
 slug: hairenupp-vanematele-kuidas-valida
 lang: et
-image: /assets/img/posts/eldera-go-drosibas-poga-senioriem-rokasspradze.webp
+image: /assets/img/posts/hairenupp-vanematele-kuidas-valida.webp
 image_alt: "Eldera Go häirenupp randmel"
 alternates:
   - lang: et

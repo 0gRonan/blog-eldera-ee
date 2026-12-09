@@ -5,8 +5,8 @@ description: "Mida kukkumisandur eakale teeb ja mida mitte: see aitab lähedasi 
 date: 2026-11-29 09:15:00 +0200
 slug: kukkumise-tuvastus-eakale-mida-see-teeb-ja-mida-mitte
 lang: et
-image: /assets/img/posts/eldera-gimenes-lietotne-bridinajumi.webp
-image_alt: "Näidisvaade rakenduse häiretest, kus on näha SOS-nupu vajutus ja tuvastatud kukkumine"
+image: /assets/img/posts/kukkumise-tuvastus-eakale-mida-see-teeb-ja-mida-mitte.webp
+image_alt: "Eldera Go häirenupp ja näidisvaade rakenduse häiretest"
 alternates:
   - lang: et
     url: https://blog.eldera.ee/kukkumise-tuvastus-eakale-mida-see-teeb-ja-mida-mitte/
@@ -25,8 +25,6 @@ Paljud lähedased loodavad kukkumisandurit eakale otsides seadet, mis ise „nä
 Kantav seade, näiteks [Eldera Go](https://eldera.ee/hairenupp), võib tuvastada võimaliku kukkumise ja saata häire ka siis, kui SOS-nuppu ei ole vajutatud. Häire läheb sinu valitud lähedastele pererakendusse. Seejärel saavad lähedased proovida eakaga ühendust võtta seadme enda kaudu ja, kui ta on väljaspool kodu, näha ligikaudset asukohta.
 
 See on kasulik olukordades, kus aeg on oluline: inimene on kukkunud, on segaduses või ei ulatu nupuni ning lähedased saaksid sellest teada alles mitme tunni pärast. Funktsioon töötab taustal – eakal ei pea meeles pidama „andurit sisse lülitada“. Ta peab seadet kandma ja hoolitsema, et see oleks laetud. Loe ka lähemalt [kukkumisandurist](https://eldera.ee/kukkumisandur).
-
-![Eldera Go nupp kukkumise tuvastusega randmel](/assets/img/posts/eldera-go-drosibas-poga-senioriem-rokasspradze.webp)
 
 ## Mida see ei suuda
 

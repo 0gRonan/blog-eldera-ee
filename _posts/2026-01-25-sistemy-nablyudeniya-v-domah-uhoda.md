@@ -5,7 +5,7 @@ description: "Руководство для учреждений по уходу
 date: 2026-01-25 09:00:00 +0200
 slug: sistemy-nablyudeniya-v-domah-uhoda
 lang: ru
-image: /assets/img/posts/senioru-aprupes-uzraudzibas-sistemas.webp
+image: /assets/img/posts/sistemy-nablyudeniya-v-domah-uhoda.webp
 image_alt: "Пожилые жители и сотрудница по уходу в общей комнате отдыха"
 permalink: /ru/sistemy-nablyudeniya-v-domah-uhoda/
 alternates:
