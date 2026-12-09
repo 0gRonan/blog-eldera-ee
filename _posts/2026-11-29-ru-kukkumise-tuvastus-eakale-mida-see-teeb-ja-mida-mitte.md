@@ -5,7 +5,7 @@ description: "Что делает датчик падения для пожил�
 date: 2026-11-29 09:15:00 +0200
 slug: kukkumise-tuvastus-eakale-mida-see-teeb-ja-mida-mitte
 lang: ru
-image: /assets/img/posts/kukkumise-tuvastus-eakale-mida-see-teeb-ja-mida-mitte.webp
+image: /assets/img/posts/ru-kukkumise-tuvastus-eakale-mida-see-teeb-ja-mida-mitte.webp
 image_alt: "Кнопка Eldera Go и пример экрана оповещений в приложении"
 permalink: /ru/kukkumise-tuvastus-eakale-mida-see-teeb-ja-mida-mitte/
 alternates:
