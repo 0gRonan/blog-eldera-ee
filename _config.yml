@@ -53,6 +53,7 @@ t:
   footer_links: Lingid
   footer_operator: Teenuse osutaja
   privacy: Privaatsuspoliitika
+  cookie_settings: Küpsiste seaded
   legal: Ettevõtte andmed
   terms: Müügi- ja lepingutingimused
   copyright_owner: E2Technologies OÜ
@@ -101,6 +102,7 @@ i18n:
       footer_links: Ссылки
       footer_operator: Оператор
       privacy: Политика конфиденциальности
+      cookie_settings: Настройки cookie
       legal: Данные компании
       terms: Условия продажи и договора
       copyright_owner: E2Technologies OÜ
