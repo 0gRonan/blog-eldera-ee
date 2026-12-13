@@ -1,0 +1,28 @@
+# Blogi eakate turvalisusest ja igapäevaelust
+
+> Artiklid eakate vanemate turvalisusest, igapäevaelust ja sellest, kuidas lähedased saavad muutusi õigel ajal märgata. Ilma kaamerateta.
+
+Language: Eesti (et). Site: https://blog.eldera.ee/
+
+## English summary
+
+Eldera blog (Estonian) — articles on the safety and daily life of elderly parents and how relatives can notice changes in time, without cameras.
+
+## Contact
+
+- Email: info@e2.dev
+
+## Key pages
+
+- [Blogi eakate turvalisusest ja igapäevaelust](https://blog.eldera.ee/): Artiklid eakate vanemate turvalisusest, igapäevaelust ja sellest, kuidas lähedased saavad muutusi õigel ajal märgata. Ilma kaamerateta.
+- [Блог о безопасности и повседневной жизни пожилых](https://blog.eldera.ee/ru/): Статьи о безопасности и повседневной жизни пожилых родителей и о том, как близким вовремя заметить перемены. Без камер.
+- [Külmkapp ja eakate tervis: mida räägivad igapäevased harjumused | Blogi eakate turvalisusest ja igapäevaelust](https://blog.eldera.ee/kulmkapp-ja-eakate-tervis/): Kuidas lihtne külmkapi ukse andur aitab märgata, et üksi elava eaka vanema igapäevased harjumused muutuvad. Ilma kaamerate ja ilma jälgimiseta.
+- [Холодильник и здоровье родителей: о чём говорят привычки | Блог о безопасности и повседневной жизни пожилых](https://blog.eldera.ee/ru/kulmkapp-ja-eakate-tervis/): Как простой датчик на дверце холодильника может помочь заметить, что привычки пожилого родителя, живущего одного, меняются. Без камер и без слежки.
+- [Определение падения у пожилых: что оно делает и чего не делает | Блог о безопасности и повседневной жизни пожилых](https://blog.eldera.ee/ru/kukkumise-tuvastus-eakale-mida-see-teeb-ja-mida-mitte/): Что делает датчик падения для пожилого человека и чего не делает: он помогает оповестить близких, но не распознаёт каждое падение и не заменяет кнопку SOS и звонок на 112.
+- [Kukkumise tuvastus eakale: mida see teeb ja mida mitte | Blogi eakate turvalisusest ja igapäevaelust](https://blog.eldera.ee/kukkumise-tuvastus-eakale-mida-see-teeb-ja-mida-mitte/): Mida kukkumisandur eakale teeb ja mida mitte: see aitab lähedasi teavitada, kuid ei tuvasta iga kukkumist ega asenda SOS-nuppu ega kõnet numbrile 112.
+- [Кнопка SOS для родителей: как выбрать | Блог о безопасности и повседневной жизни пожилых](https://blog.eldera.ee/ru/hairenupp-vanematele-kuidas-valida/): Как выбрать тревожную кнопку для пожилого человека, если родители живут одни: кому приходит сигнал SOS, нужен ли смартфон и что делает определение падения.
+- [Häirenupp vanematele: kuidas valida | Blogi eakate turvalisusest ja igapäevaelust](https://blog.eldera.ee/hairenupp-vanematele-kuidas-valida/): Kuidas valida häirenuppu eakale, kui vanemad elavad üksi: kellele SOS-häire läheb, kas on vaja nutitelefoni ja mida kukkumise tuvastus teeb.
+- [Системы наблюдения в домах ухода: безопасность и эффективность | Блог о безопасности и повседневной жизни пожилых](https://blog.eldera.ee/ru/hooldekodude-jalgimissusteemid/): Руководство для учреждений по уходу по внедрению систем наблюдения: как повысить безопасность проживающих и сделать работу персонала эффективнее.
+- [Hooldekodude jälgimissüsteemid: turvalisus ja tõhusus | Blogi eakate turvalisusest ja igapäevaelust](https://blog.eldera.ee/hooldekodude-jalgimissusteemid/): Juhend hooldusasutustele jälgimissüsteemide kasutuselevõtuks. Kuidas parandada elanike turvalisust ja muuta personali töö tõhusamaks.
+- [Дистанционный присмотр за пожилыми родителями: полное руководство | Блог о безопасности и повседневной жизни пожилых](https://blog.eldera.ee/ru/eakate-vanemate-kaugjalgimine-juhend/): Подробное руководство о том, как обеспечить безопасность и спокойствие родителей с помощью современных технологий, даже если вы живёте далеко от них.
+- [Eakate vanemate kaugjälgimine: põhjalik juhend | Blogi eakate turvalisusest ja igapäevaelust](https://blog.eldera.ee/eakate-vanemate-kaugjalgimine-juhend/): Põhjalik juhend sellest, kuidas tagada vanemate turvalisus ja meelerahu kaasaegse tehnoloogiaga, isegi kui elad nendest kaugel.
